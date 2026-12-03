@@ -18,11 +18,11 @@ Mónika Farsang and Luca Szegletes. [Controlling Agents by Constrained Policy Up
 Mónika Farsang and Luca Szegletes. [Decaying Clipping Range in Proximal Policy Optimization.](https://doi.org/10.1109/SACI51354.2021.9465602) 2021 IEEE 15th International Symposium on Applied Computational Intelligence and Informatics (SACI). 2021.
 
 # Workshop Papers and Preprints
+Tudor Braicu, Joseph DelPreto, Jared Boyer, Mónika Farsang, Maximilian Stölzle, Tim Niklas Seyde, Daniela Rus. [Perceiving and Predicting Dynamic Sports: Spatiotemporal Intelligence in Vision Models for Egocentric Tennis Video.](https://doi.org/10.48550/arXiv.2610.37619) Arxiv preprint. 2026.
+
 Mónika Farsang, Ramin Hasani, Daniela Rus, Radu Grosu. [Riccati State Space Models: Non-iterative Parallelization for Nonlinear Sequence Modeling.](https://doi.org/10.48550/arXiv.2609.35441) Arxiv preprint. 2026.
 
 Mónika Farsang, Ramin Hasani, Daniela Rus, Radu Grosu. [Reshape and Recur: Improving SSMs with Input Reshaping and Depth Recurrence.](https://doi.org/10.48550/arXiv.2605.16048) Arxiv preprint. 2026.
-
-Julian Lemmel\*, Felix Resch\*, Mónika Farsang, Ramin Hasani, Daniela Rus, Radu Grosu. [Adaptive Control in Autonomous Driving via Real-Time Recurrent RL.](https://doi.org/10.48550/arXiv.2602.02236) Arxiv preprint. 2026.
 
 Julian Lemmel\*, Felix Resch\*, Mónika Farsang, Ramin Hasani, Daniela Rus, Radu Grosu. [Online Fine-Tuning of Pretrained Controllers for Autonomous Driving via Real-Time Recurrent RL.](https://openreview.net/forum?id=8wZLwpLErT) Catch, Adapt, and Operate: Monitoring ML Models Under Drift Workshop at ICLR 2026.
 
