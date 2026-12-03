@@ -96,11 +96,17 @@ subtitle: PhD student @ TU Wien | MIT
 </table>
 
 ## News
+[[Preprint](https://doi.org/10.48550/arXiv.2610.37619) - Oct 2026] "Perceiving and Predicting Dynamic Sports: Spatiotemporal Intelligence in Vision Models for Egocentric Tennis Video".
+
+[Grant - Oct 2026] I received [2nd prize at the Austrian Marshall Plan Foundation Poster Session](https://www.marshallplan.at/news-2025/2026/10/12/ampf-poster-session-2026) in New York.
+
+[Project Grant - Oct 2026] Our project, [Study T-Cell Antigen Recognition via Autonomous Microscopy](https://www.fwf.ac.at/en/research-radar/10.55776/PAT1978426), has been awarded funding through the Principal Investigator Projects program of the Austrian Science Fund FWF.
+
 [[Preprint](https://doi.org/10.48550/arXiv.2609.35441) - Sept 2026] "Riccati State Space Models: Non-iterative Parallelization for Nonlinear Sequence Modeling".
 
 [[Grant](https://www.tuwien.at/en/research/funding-opportunities/awards/lions-sponsorship/lions-sponsorship-2026/price-winner) - Jul 2026] I received the [Lions Sponsorship](https://www.tuwien.at/en/research/funding-opportunities/awards/lions-sponsorship) 2026 from Lions Club Wien St. Stephan and TU Wien.
 
-[[Project Grant](https://lnkd.in/p/dUBC_Bpe) - Jul 2026] Our project [AIDA (AI-Driven Distributed Autonomy)](https://www.fwf.ac.at/en/research-radar/10.55776/PAT3743226) has been awarded funding through the Principal Investigator Projects program of the Austrian Science Fund FWF.
+[[Project Grant](https://lnkd.in/p/dUBC_Bpe) - Jul 2026] Our project, [AIDA (AI-Driven Distributed Autonomy)](https://www.fwf.ac.at/en/research-radar/10.55776/PAT3743226), has been awarded funding through the Principal Investigator Projects program of the Austrian Science Fund FWF.
 
 [[RoboRacer Grand Prix](https://www.linkedin.com/posts/great-work-by-all-involved-ugcPost-7471631589169516544-ZPa-/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADY-1ZoBs47NEbF7a1gc4_WN7IsmKq1hJck) - June 2026] Supported this year's RoboRacer Competition at ICRA 2026 as Race Marshal. Vienna, Austria.
 
