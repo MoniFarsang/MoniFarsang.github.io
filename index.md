@@ -1,12 +1,15 @@
 ---
 layout: home
 title: Monika Farsang
-subtitle: PhD student @ TU Wien | MIT 
+subtitle: Towards Sustainable and Interpretable Machine Learning
 ---
 
-<p style="text-align: justify;">I am a PhD student in Computer Engineering at the Vienna University of Technology (TU Wien), co-supervised by Prof. Radu Grosu (TU Wien), Prof. Gerhard Schütz (TU Wien), and Prof. Daniela Rus (MIT). My research focuses on the interpretability and scalability of bio-inspired neural networks in robotics and autonomous systems. I work with architectures such as Neural Circuit Policies (NCPs) and Liquid Time-Constant Networks (LTCs), inspired by <em>C. elegans</em>, to enhance transparency and trust in AI decision-making while ensuring efficiency for real-world applications.</p>
+<p style="text-align: justify;">I am a PhD student at TU Wien and a Visiting Researcher at MIT CSAIL, co-supervised by Prof. Radu Grosu, Prof. Daniela Rus and Prof. Gerhard Schütz. 
+    
+My research lies at the intersection of machine learning, dynamical systems, neuroscience, and robotics. I develop interpretable, efficient, and biologically inspired neural architectures, with a particular focus on nonlinear state-space models and recurrent neural networks. My work bridges mathematical foundations and real-world applications, aiming to make artificial intelligence more sustainable, robust, and trustworthy.
+</p>
 
-## Education & Experience
+## Education and Experience
 
 <table style="padding-top:30px;width:100%;max-width:800px;">
     <tbody>
@@ -95,7 +98,7 @@ subtitle: PhD student @ TU Wien | MIT
   </tbody>
 </table>
 
-## News
+## Recent News
 [[Preprint](https://doi.org/10.48550/arXiv.2610.37619) - Oct 2026] "Perceiving and Predicting Dynamic Sports: Spatiotemporal Intelligence in Vision Models for Egocentric Tennis Video".
 
 [Grant - Oct 2026] I received [2nd prize at the Austrian Marshall Plan Foundation Poster Session](https://www.marshallplan.at/news-2025/2026/10/12/ampf-poster-session-2026) in New York.
